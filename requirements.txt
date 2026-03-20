@@ -1,0 +1,8 @@
+streamlit>=1.35.0
+langchain>=0.2.0
+langchain-groq>=0.1.6
+langchain-community>=0.2.0
+duckduckgo-search>=6.1.0
+wikipedia>=1.4.0
+arxiv>=2.1.0
+python-dotenv>=1.0.0
